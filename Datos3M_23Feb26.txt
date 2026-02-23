@@ -1,0 +1,7 @@
+Nombre : Gabriela
+Apellidos : cancino
+Edad : 20
+Telefono : 9612950318
+Estatura : 156
+Genero : Femenino
+
